@@ -1,0 +1,30 @@
+dependencies:
+  # Upstream m5stack/XiaoZhi-Card pinned submodules (commit 44aa2f2b91c3e938932bb41f670e984cf752b731)
+  charger_aw32001:
+    git: https://github.com/hlym123/charger_aw32001.git
+    version: 800b3bb71f3c63746a642bc398d5210dd90d778f
+  guage_bq27220:
+    git: https://github.com/hlym123/guage_bq27220.git
+    version: fcfbe288f8e0f9358adf8432c82373a8d79020c0
+  xiaozhi-fonts:
+    git: https://github.com/hlym123/xiaozhi-fonts.git
+    version: c7dfd508c1fb05e261b5c5d40e5094bd336d07c0
+  esp_lvgl_port:
+    git: https://github.com/hlym123/esp_lvgl_port.git
+    version: 7f8618292b706d127d94bfe4045ac1d3f595b8be
+  lvgl/lvgl:
+    git: https://github.com/hlym123/lvgl.git
+    version: 493af7be9bbcd291d424e702d0c8c6127c0a0386
+  esp_epd_gdey027t91:
+    git: https://github.com/hlym123/esp_epd_gdey027t91.git
+    version: e7e4420392a8cf0927e79ed286f18531a14c433b
+
+  # Upstream registry components required by xiaozhi-card
+  78/esp-wifi-connect: ~2.4.3
+  78/esp-opus-encoder: ~2.4.0
+  78/esp-opus: ^1.0.5
+  78/esp-ml307: ~3.2.4
+  espressif/led_strip: ^2.5.5
+  espressif/esp_codec_dev: ~1.3.6
+  espressif/button: ~4.1.3
+  espressif/esp_lcd_touch_ft5x06: ~1.0.7

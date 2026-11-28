@@ -12,7 +12,7 @@ EspHub projects and firmware examples for the **M5Stack Xiaozhi Card** (`m5stack
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `back-button` | Xiaozhi Card Back Button | `m5stack/xiaozhi-card` | `fcfed836-f1cb-4bd6-9979-48a3b6ba7708` |
+| `factory-demo` | Xiaozhi Card Factory Demo | `m5stack/xiaozhi-card` | `fcfed836-f1cb-4bd6-9979-48a3b6ba7708` |
 
 ## Local Validation & Build
 
