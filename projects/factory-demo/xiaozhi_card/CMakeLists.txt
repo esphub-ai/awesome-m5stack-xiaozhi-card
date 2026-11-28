@@ -47,6 +47,7 @@ if(NOT CMAKE_BUILD_EARLY_EXPANSION)
         "${demo}/audio/audio_codec.cc"
         "${demo}/audio/audio_service.cc"
         "${demo}/audio/codecs/es8311_audio_codec.cc"
+        "${demo}/audio/processors/audio_debugger.cc"
         "${demo}/audio/processors/no_audio_processor.cc"
         "${demo}/display/display.cc"
         "${demo}/display/epd_display.cc"
