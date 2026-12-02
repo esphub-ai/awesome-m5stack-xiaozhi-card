@@ -1,7 +1,7 @@
 {
   "id": "fcfed836-f1cb-4bd6-9979-48a3b6ba7708",
   "name": "Xiaozhi Card Factory Demo",
-  "description": "Run the official M5Stack Xiaozhi Card AI voice assistant firmware with the 2.7-inch e-paper UI, capacitive touch gestures, ES8311 audio codec, dual Wi-Fi/4G networking, and battery management.",
+  "description": "EspHub port of m5stack/XiaoZhi-Card (commit 44aa2f2b) for M5Stack Xiaozhi Card. Run the official M5Stack Xiaozhi Card AI voice assistant firmware with the 2.7-inch e-paper UI, capacitive touch gestures, ES8311 audio codec, dual Wi-Fi/4G networking, and battery management.",
   "boards": [
     "m5stack/xiaozhi-card"
   ],
